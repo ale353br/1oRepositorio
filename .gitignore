@@ -1,0 +1,108 @@
+# ---------- Python ----------
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Type checkers / linters
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ---------- Virtual environments ----------
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# ---------- Environment / secrets ----------
+*.env
+.env.*
+!.env.example
+secrets.json
+
+# ---------- FastAPI / Web ----------
+# Uvicorn / Gunicorn logs
+*.log
+logs/
+
+# SQLite databases (common in FastAPI dev)
+*.db
+*.sqlite
+*.sqlite3
+
+# Alembic (keep migration scripts, ignore local cache)
+# alembic.ini   # uncomment if it contains secrets
+
+# Static / media uploads
+staticfiles/
+media/
+uploads/
+
+# ---------- Dependency managers ----------
+# Poetry / PDM / pipenv lock caches
+.pdm.toml
+__pypackages__/
+
+# ---------- IDEs / editors ----------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
